@@ -1,0 +1,2 @@
+# A versão terminal usa apenas a biblioteca padrão do Python 3.10+.
+# Pandas e Streamlit entram na próxima etapa (dashboard).
